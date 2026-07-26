@@ -107,15 +107,15 @@ analise-credito-ml/
 
 **Distribuição do FICO por inadimplência**
 
-![Distribuição do FICO por inadimplência](images/fico_por_inadimplencia.png)
+![Distribuição do FICO por inadimplência](Random%20Forests%20para%20Dados%20de%20Financiamento%20Pessoal/images/fico_por_inadimplencia.png)
 
 **Inadimplência por finalidade do empréstimo**
 
-![Inadimplência por finalidade](images/finalidade_por_inadimplencia.png)
+![Inadimplência por finalidade](Random%20Forests%20para%20Dados%20de%20Financiamento%20Pessoal/images/finalidade_por_inadimplencia.png)
 
 **FICO x Taxa de juros**
 
-![FICO x taxa de juros](images/fico_x_taxa_juros.png)
+![FICO x taxa de juros](Random%20Forests%20para%20Dados%20de%20Financiamento%20Pessoal/images/fico_x_taxa_juros.png)
 
 ## Principais aprendizados
 
